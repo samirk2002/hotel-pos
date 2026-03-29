@@ -1,0 +1,20 @@
+# Backend
+hotel-pos/backend/venv/
+hotel-pos/backend/.env
+hotel-pos/backend/__pycache__/
+hotel-pos/backend/**/__pycache__/
+hotel-pos/backend/*.pdf
+hotel-pos/backend/*.log
+
+# Frontend
+hotel-pos/frontend/node_modules/
+hotel-pos/frontend/.env
+hotel-pos/frontend/build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
